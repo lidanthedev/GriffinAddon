@@ -7,6 +7,7 @@ import me.lidan.cavecrawlers.gui.builder.item.ItemBuilder;
 import me.lidan.cavecrawlers.index.IndexCategory;
 import me.lidan.cavecrawlers.stats.StatType;
 import me.lidan.cavecrawlers.utils.MiniMessageUtils;
+import me.lidan.griffinAddon.abilities.DashAbility;
 import me.lidan.griffinAddon.abilities.PullAbility;
 import me.lidan.griffinAddon.abilities.SpadeAbility;
 import me.lidan.griffinAddon.griffin.*;
@@ -78,6 +79,7 @@ public final class GriffinAddon extends JavaPlugin implements Listener {
     private void registerAbilities() {
         CaveCrawlers.getAPI().getAbilityAPI().registerAbility("SPADE", new SpadeAbility());
         CaveCrawlers.getAPI().getAbilityAPI().registerAbility("PULL", new PullAbility());
+        CaveCrawlers.getAPI().getAbilityAPI().registerAbility("DASH", new DashAbility());
     }
 
     private void registerEvents() {
